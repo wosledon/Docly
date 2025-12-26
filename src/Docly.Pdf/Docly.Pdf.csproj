@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    
+    <!-- 包信息 -->
+    <PackageId>Docly.Pdf</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Docly Team</Authors>
+    <Company>Docly</Company>
+    <Description>Docly.Pdf 是一个跨平台的 PDF 文档处理库，支持创建、编辑和转换 PDF 文件。</Description>
+    <Copyright>Copyright © 2025</Copyright>
+    <PackageTags>pdf;document;converter;editor</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/yourusername/Docly</RepositoryUrl>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="PdfSharpCore" Version="1.3.65" />
+  </ItemGroup>
+
+</Project>

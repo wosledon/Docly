@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Docly.Pdf/Docly.Pdf.csproj" />
+    <Project Path="src/Docly/Docly.csproj" />
+  </Folder>
+</Solution>
